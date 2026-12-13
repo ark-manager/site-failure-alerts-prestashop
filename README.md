@@ -42,3 +42,8 @@ after against its own normal, and gives your team one prioritised list: what nee
 what can wait, and what can be left alone.
 
 PrestaShop 1.7.8 – 9 · PHP 7.2+ · AFL-3.0.
+
+## Read more
+
+- [PrestaShop orders stopped coming in: the shop is up, the sales are not](https://www.ark-manager.com/prestashop-orders-stopped/)
+- [Free site failure alerts for every platform](https://www.ark-manager.com/free-site-failure-alerts/)
